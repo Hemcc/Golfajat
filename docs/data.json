@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-27T16:20:01.372761",
-  "updated_at_display": "27.12.2026 klo 16:20",
+  "updated_at": "2026-12-27T17:48:12.368665",
+  "updated_at_display": "27.12.2026 klo 17:48",
   "date": "2026-12-27",
   "total_slots": 0,
   "courses": [
@@ -12,7 +12,7 @@
       "url": "https://tapiola.nexgolf.fi/",
       "slots": [],
       "slot_count": 0,
-      "scraped_at": "2026-12-27T16:20:00.831614",
+      "scraped_at": "2026-12-27T17:48:11.035019",
       "scrape_ok": true
     },
     {
@@ -23,7 +23,7 @@
       "url": "https://vantaangolf.nexgolf.fi/",
       "slots": [],
       "slot_count": 0,
-      "scraped_at": "2026-12-27T16:20:00.916021",
+      "scraped_at": "2026-12-27T17:48:11.868442",
       "scrape_ok": true
     },
     {
@@ -34,7 +34,7 @@
       "url": "https://nurmijarvi.nexgolf.fi/",
       "slots": [],
       "slot_count": 0,
-      "scraped_at": "2026-12-27T16:20:01.030101",
+      "scraped_at": "2026-12-27T17:48:12.031025",
       "scrape_ok": true
     },
     {
@@ -45,7 +45,7 @@
       "url": "https://espoogolf.nexgolf.fi/",
       "slots": [],
       "slot_count": 0,
-      "scraped_at": "2026-12-27T16:20:01.175584",
+      "scraped_at": "2026-12-27T17:48:12.174749",
       "scrape_ok": true
     },
     {
@@ -56,7 +56,7 @@
       "url": "https://mastersgolf.nexgolf.fi/",
       "slots": [],
       "slot_count": 0,
-      "scraped_at": "2026-12-27T16:20:01.344487",
+      "scraped_at": "2026-12-27T17:48:12.346558",
       "scrape_ok": true
     }
   ]
